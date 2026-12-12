@@ -2,16 +2,27 @@
 
 🌐 **English** | [हिंदी](README.hi.md)
 
-Lesson code: [`variables.py`](variables.py)
+Each topic has its own file. Run them one by one, in order:
+
+| # | Topic | File |
+|---|---|---|
+| 1 | Variables | [`01_variables.py`](01_variables.py) |
+| 2 | Data types | [`02_data_types.py`](02_data_types.py) |
+| 3 | Math | [`03_math.py`](03_math.py) |
+| 4 | Type conversion | [`04_type_conversion.py`](04_type_conversion.py) |
+| 5 | f-strings | [`05_f_strings.py`](05_f_strings.py) |
+| 6 | Naming rules | [`06_naming_rules.py`](06_naming_rules.py) |
 
 ```powershell
-python lesson-02-variables-datatypes\variables.py
+python lesson-02-variables-datatypes\01_variables.py
 ```
-Run it, then read each section below and match the output with the code that printed it.
+After running each file, read its section below and match the output with the code.
 
 ---
 
 ## 1. What is a variable?
+
+▶️ Code: [`01_variables.py`](01_variables.py) · Run: `python lesson-02-variables-datatypes\01_variables.py`
 
 A variable is like a **box with a name label**. You put a value inside, and later you use the name to get the value back.
 
@@ -32,6 +43,8 @@ quantity = 4      # the box now holds 4; the 3 is gone
 ---
 
 ## 2. Data types — what kind of value is it?
+
+▶️ Code: [`02_data_types.py`](02_data_types.py) · Run: `python lesson-02-variables-datatypes\02_data_types.py`
 
 Python remembers the **type** of every value. The 4 types you will use most:
 
@@ -55,6 +68,8 @@ print(price, type(price))    # 49.5 <class 'float'>
 
 ## 3. Doing math
 
+▶️ Code: [`03_math.py`](03_math.py) · Run: `python lesson-02-variables-datatypes\03_math.py`
+
 ```python
 total = quantity * price     # 4 × 49.5 = 198.0
 ```
@@ -74,6 +89,8 @@ total = quantity * price     # 4 × 49.5 = 198.0
 ---
 
 ## 4. Type conversion — changing one type into another
+
+▶️ Code: [`04_type_conversion.py`](04_type_conversion.py) · Run: `python lesson-02-variables-datatypes\04_type_conversion.py`
 
 When a user types something, or a program reads a file, numbers arrive as **text (`str`)**. You must convert them before doing math:
 
@@ -98,6 +115,8 @@ print(age_text + 1)   # ❌ TypeError: you can't add text and a number
 ---
 
 ## 5. f-strings — putting values inside text
+
+▶️ Code: [`05_f_strings.py`](05_f_strings.py) · Run: `python lesson-02-variables-datatypes\05_f_strings.py`
 
 Put an `f` before the quotes and write variables inside `{ }`:
 
@@ -125,6 +144,8 @@ print(f"Math inside braces: {quantity * price}")   # 198.0
 ---
 
 ## 6. Rules for naming variables
+
+▶️ Code: [`06_naming_rules.py`](06_naming_rules.py) · Run: `python lesson-02-variables-datatypes\06_naming_rules.py`
 
 - ✅ Use lowercase words joined by underscores: `total_price`, `first_name`
 - ❌ A name cannot start with a number: `2price = 5` → error

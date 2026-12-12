@@ -2,16 +2,27 @@
 
 🌐 [English](README.md) | **हिंदी**
 
-Lesson code: [`variables.py`](variables.py)
+हर topic की अपनी अलग file है। इन्हें order में एक-एक करके run करें:
+
+| # | Topic | File |
+|---|---|---|
+| 1 | Variables | [`01_variables.py`](01_variables.py) |
+| 2 | Data types | [`02_data_types.py`](02_data_types.py) |
+| 3 | Math | [`03_math.py`](03_math.py) |
+| 4 | Type conversion | [`04_type_conversion.py`](04_type_conversion.py) |
+| 5 | f-strings | [`05_f_strings.py`](05_f_strings.py) |
+| 6 | Naming rules | [`06_naming_rules.py`](06_naming_rules.py) |
 
 ```powershell
-python lesson-02-variables-datatypes\variables.py
+python lesson-02-variables-datatypes\01_variables.py
 ```
-पहले file run करें, फिर नीचे का हर section पढ़ें और output की हर line को उस code से match करें जिसने उसे print किया।
+हर file run करने के बाद नीचे उसका section पढ़ें और output को code से match करें।
 
 ---
 
 ## 1. Variable क्या है?
+
+▶️ Code: [`01_variables.py`](01_variables.py) · Run: `python lesson-02-variables-datatypes\01_variables.py`
 
 Variable एक **box** जैसा है जिस पर name का label लगा हो। आप box में value store करते हैं, और बाद में उसी name से value वापस use करते हैं।
 
@@ -32,6 +43,8 @@ quantity = 4      # अब box में 4 है, पुराना 3 हट �
 ---
 
 ## 2. Data types: value किस type की है?
+
+▶️ Code: [`02_data_types.py`](02_data_types.py) · Run: `python lesson-02-variables-datatypes\02_data_types.py`
 
 Python हर value का **type** याद रखता है। ये 4 types सबसे ज़्यादा use होते हैं:
 
@@ -55,6 +68,8 @@ print(price, type(price))    # 49.5 <class 'float'>
 
 ## 3. Math
 
+▶️ Code: [`03_math.py`](03_math.py) · Run: `python lesson-02-variables-datatypes\03_math.py`
+
 ```python
 total = quantity * price     # 4 × 49.5 = 198.0
 ```
@@ -74,6 +89,8 @@ total = quantity * price     # 4 × 49.5 = 198.0
 ---
 
 ## 4. Type conversion: एक type को दूसरे type में बदलना
+
+▶️ Code: [`04_type_conversion.py`](04_type_conversion.py) · Run: `python lesson-02-variables-datatypes\04_type_conversion.py`
 
 जब user कुछ type करता है, या program कोई file read करता है, तो numbers भी **text (`str`)** के रूप में आते हैं। Math करने से पहले उन्हें number में convert करना पड़ता है:
 
@@ -98,6 +115,8 @@ print(age_text + 1)   # ❌ TypeError: text और number को add नही�
 ---
 
 ## 5. f-strings: text के अंदर value डालना
+
+▶️ Code: [`05_f_strings.py`](05_f_strings.py) · Run: `python lesson-02-variables-datatypes\05_f_strings.py`
 
 Quotes से पहले `f` लगाएँ और variables को `{ }` के अंदर लिखें:
 
@@ -125,6 +144,8 @@ print(f"Math inside braces: {quantity * price}")   # 198.0
 ---
 
 ## 6. Variable names के rules
+
+▶️ Code: [`06_naming_rules.py`](06_naming_rules.py) · Run: `python lesson-02-variables-datatypes\06_naming_rules.py`
 
 - ✅ Lowercase words, बीच में underscore: `total_price`, `first_name`
 - ❌ Name number से start नहीं हो सकता: `2price = 5` → error
