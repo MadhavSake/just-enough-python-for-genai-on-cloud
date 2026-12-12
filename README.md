@@ -58,6 +58,7 @@ python -m pip install -r requirements.txt
 | 11 | JSON & YAML: The Language of Cloud and AI | [lesson-11-json-yaml](lesson-11-json-yaml/) |
 | 12 | Error Handling: Scripts That Don't Crash | [lesson-12-error-handling](lesson-12-error-handling/) |
 | 13 | Modules, `pip` and Virtual Environments | [lesson-13-modules-pip-venv](lesson-13-modules-pip-venv/) |
+| 14 | Web APIs with `requests` | [lesson-14-web-apis](lesson-14-web-apis/) |
 
 ## Conventions
 - Commits: `lesson-NN: short description`
