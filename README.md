@@ -1,0 +1,43 @@
+# Just Enough Python for GenAI on Cloud
+
+Learn **just enough Python** to build and deploy **Generative AI apps on AWS and GCP** — starting from zero.
+
+## Who this is for
+- Complete beginners: **no coding experience needed**, Python can be your first language
+- Anyone who wants practical Python for GenAI and the cloud, without heavy theory or math
+
+## How to use this repo
+- Every episode has its own folder: `epNN-topic\`
+- Each folder has a `README.md` (explanation + exercises) and the code
+- Code is written and tested for **Windows** (also works on Mac/Linux with `python3`)
+- New here? Start with **[Episode 01](ep01-intro-setup/)** — it shows how to install Python on Windows
+
+```powershell
+git clone https://github.com/MadhavSake/just-enough-python-for-genai-on-cloud.git
+cd just-enough-python-for-genai-on-cloud
+python ep01-intro-setup\hello.py
+```
+
+## Roadmap
+
+| Phase | Episodes | Topics |
+|---|---|---|
+| 0 · Start | 01 | Install Python on Windows, your first program |
+| 1 · Python Basics | 02–09 | Variables & types, strings, lists, dictionaries, conditions, loops, functions, **Project #1** |
+| 2 · Real-world Python | 10–16 | Files, JSON/YAML, errors, modules & packages, calling web APIs, classes, **Project #2** |
+| 3 · Python on the Cloud | 17–20 | AWS with boto3, Google Cloud Python SDK, **Project #3** |
+| 4 · GenAI on Cloud | 21–30 | pandas, Amazon Bedrock, Vertex AI, prompts, embeddings, RAG, FastAPI, deployment, AI agents |
+
+## Episodes
+
+| # | Episode | Code |
+|---|---|---|
+| 01 | Install Python on Windows & Write Your First Program | [ep01-intro-setup](ep01-intro-setup/) |
+| 02 | Variables, Data Types & f-strings | [ep02-variables-datatypes](ep02-variables-datatypes/) |
+
+## Conventions
+- Commits: `epNN: short description`
+- **Never commit passwords, API keys or cloud credentials** — keep them in a local `.env` file (it is gitignored)
+
+## License
+MIT
