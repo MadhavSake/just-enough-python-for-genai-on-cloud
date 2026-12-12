@@ -282,4 +282,4 @@ Run it:
 python lesson-02-variables-datatypes\bill.py
 ```
 
-_Try it yourself first — the solution will be added later._
+_Try it yourself first, then check your answer: [`solutions/bill.py`](solutions/bill.py)_

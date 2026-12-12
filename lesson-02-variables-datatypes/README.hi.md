@@ -282,4 +282,4 @@ Run करने के लिए:
 python lesson-02-variables-datatypes\bill.py
 ```
 
-_पहले खुद try करें, solution बाद में add किया जाएगा।_
+_पहले खुद try करें, फिर अपना answer यहाँ check करें: [`solutions/bill.py`](solutions/bill.py)_
