@@ -2,6 +2,8 @@
 
 🌐 [English](README.md) | **हिंदी**
 
+🎯 **Interview prep:** इस lesson के [Interview questions और answers](interview-questions.hi.md)
+
 हर topic की अपनी अलग file है। इन्हें order में एक-एक करके run करें:
 
 | # | Topic | File |

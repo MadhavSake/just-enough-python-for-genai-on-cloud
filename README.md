@@ -8,7 +8,8 @@ Learn **just enough Python** to build and deploy **Generative AI apps on AWS and
 
 ## How to use this repo
 - Every lesson has its own folder: `lesson-NN-topic\`
-- Each folder has a `README.md` (explanation + exercises) and the code
+- Each folder has a `README.md` (explanation + exercises), the code, and `interview-questions.md` for interview prep
+- Every explanation is available in **English** and **Hindi** (`README.hi.md`, `interview-questions.hi.md`)
 - Code is written and tested for **Windows** (also works on Mac/Linux with `python3`)
 - New here? Start with **[Lesson 01](lesson-01-install-python/)** — it shows how to install Python on Windows
 

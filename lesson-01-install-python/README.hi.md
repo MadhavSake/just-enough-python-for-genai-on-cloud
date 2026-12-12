@@ -2,6 +2,8 @@
 
 🌐 [English](README.md) | **हिंदी**
 
+🎯 **Interview prep:** इस lesson के [Interview questions और answers](interview-questions.hi.md)
+
 कोई coding experience नहीं चाहिए। यह lesson बिल्कुल zero से start होता है।
 
 ## इस lesson में आप सीखेंगे
