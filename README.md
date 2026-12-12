@@ -39,6 +39,7 @@ python lesson-01-install-python\hello.py
 |---|---|---|
 | 01 | Install Python on Windows & Write Your First Program | [lesson-01-install-python](lesson-01-install-python/) |
 | 02 | Variables, Data Types & f-strings | [lesson-02-variables-datatypes](lesson-02-variables-datatypes/) |
+| 03 | Strings: Working with Text | [lesson-03-strings](lesson-03-strings/) |
 
 ## Conventions
 - Commits: `lesson-NN: short description`
