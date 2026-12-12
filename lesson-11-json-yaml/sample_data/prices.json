@@ -1,0 +1,12 @@
+{
+  "currency": "USD",
+  "hours_per_month": 730,
+  "note": "Example prices for learning, not real-time cloud prices",
+  "instances": {
+    "t3.micro": {"vcpu": 2, "memory_gb": 1, "price_per_hour": 0.0104},
+    "t3.small": {"vcpu": 2, "memory_gb": 2, "price_per_hour": 0.0208},
+    "t3.medium": {"vcpu": 2, "memory_gb": 4, "price_per_hour": 0.0416},
+    "m5.large": {"vcpu": 2, "memory_gb": 8, "price_per_hour": 0.096},
+    "c5.xlarge": {"vcpu": 4, "memory_gb": 8, "price_per_hour": 0.17}
+  }
+}

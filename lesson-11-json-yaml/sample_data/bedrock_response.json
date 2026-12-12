@@ -1,0 +1,13 @@
+{
+  "output": {
+    "message": {
+      "role": "assistant",
+      "content": [
+        {"text": "Your pod is restarting because it runs out of memory. Increase the memory limit or fix the memory leak."}
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {"inputTokens": 52, "outputTokens": 24, "totalTokens": 76},
+  "metrics": {"latencyMs": 830}
+}

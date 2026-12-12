@@ -1,0 +1,19 @@
+# Application settings - YAML allows comments!
+app:
+  name: payments-api
+  port: 8080
+  debug: false
+
+database:
+  host: db.internal
+  port: 5432
+
+environments:
+  - dev
+  - staging
+  - prod
+
+ai:
+  model: small-model
+  temperature: 0.2
+  max_tokens: 500
