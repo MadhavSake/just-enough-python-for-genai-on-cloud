@@ -43,6 +43,7 @@ python lesson-01-install-python\hello.py
 | 04 | Lists & Tuples: Storing Many Values | [lesson-04-lists-tuples](lesson-04-lists-tuples/) |
 | 05 | if / else: Making Decisions | [lesson-05-if-else](lesson-05-if-else/) |
 | 06 | Loops: Repeating Work | [lesson-06-loops](lesson-06-loops/) |
+| 07 | Dictionaries & Sets: Data with Labels | [lesson-07-dicts-sets](lesson-07-dicts-sets/) |
 
 ## Conventions
 - Commits: `lesson-NN: short description`
