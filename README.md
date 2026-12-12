@@ -44,6 +44,7 @@ python lesson-01-install-python\hello.py
 | 05 | if / else: Making Decisions | [lesson-05-if-else](lesson-05-if-else/) |
 | 06 | Loops: Repeating Work | [lesson-06-loops](lesson-06-loops/) |
 | 07 | Dictionaries & Sets: Data with Labels | [lesson-07-dicts-sets](lesson-07-dicts-sets/) |
+| 08 | Functions: Writing Reusable Code | [lesson-08-functions](lesson-08-functions/) |
 
 ## Conventions
 - Commits: `lesson-NN: short description`
