@@ -1,5 +1,7 @@
 # Episode 01 — Install Python on Windows & Write Your First Program
 
+🌐 **English** | [हिंदी](README.hi.md)
+
 No coding experience needed. This episode starts from absolute zero.
 
 ## What you'll learn
@@ -65,6 +67,42 @@ Alex is 25 years old
 <class 'str'>
 <class 'int'>
 ```
+
+---
+
+## Understand the code line by line
+
+```python
+# Lines that start with # are "comments".
+```
+A line starting with `#` is a **comment**. Python ignores it — it's a note for humans.
+
+```python
+print("Hello, World!")
+```
+`print()` shows output on the screen. Text always goes inside quotes: `"like this"` or `'like this'`.
+
+```python
+name = "Alex"
+age = 25
+```
+A **variable** is like a named box that stores a value. `=` means: store the value on the right in the box on the left.
+
+```python
+print("Hello,", name)
+```
+`print()` can show several values separated by commas. Python adds a space between them automatically.
+
+```python
+print(f"{name} is {age} years old")
+```
+**f-string**: put `f` before the quotes and write the variable inside `{ }`. Python puts its value into the text.
+
+```python
+print(type(name))   # <class 'str'>
+print(type(age))    # <class 'int'>
+```
+`type()` tells you what kind of value a variable holds. `str` = text (string), `int` = whole number (integer).
 
 ---
 
