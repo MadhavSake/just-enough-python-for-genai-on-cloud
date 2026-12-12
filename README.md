@@ -23,6 +23,14 @@ cd just-enough-python-for-genai-on-cloud
 python lesson-01-install-python\hello.py
 ```
 
+From Lesson 11 on, some lessons need extra libraries. Set up a virtual environment once (explained in [Lesson 13](lesson-13-modules-pip-venv/)):
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
 ## Roadmap
 
 | Phase | Lessons | Topics |
@@ -49,6 +57,7 @@ python lesson-01-install-python\hello.py
 | 10 | Working with Files | [lesson-10-files](lesson-10-files/) |
 | 11 | JSON & YAML: The Language of Cloud and AI | [lesson-11-json-yaml](lesson-11-json-yaml/) |
 | 12 | Error Handling: Scripts That Don't Crash | [lesson-12-error-handling](lesson-12-error-handling/) |
+| 13 | Modules, `pip` and Virtual Environments | [lesson-13-modules-pip-venv](lesson-13-modules-pip-venv/) |
 
 ## Conventions
 - Commits: `lesson-NN: short description`
