@@ -1,5 +1,5 @@
 # Lesson 02 - Exercise 1 solution: Shopping bill
-# Run: python lesson-02-variables-datatypes\solutions\bill.py
+# Run: python lesson-02-variables-datatypes\solutions\ex1_bill.py
 #
 # Try the exercise yourself first! Look at this only after you have tried.
 

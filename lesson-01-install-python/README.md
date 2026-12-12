@@ -108,6 +108,72 @@ print(type(age))    # <class 'int'>
 
 ---
 
+## ⚠️ Common mistakes
+
+You will see these errors often. Don't worry — read the **last line** of the error, it tells you what went wrong.
+
+### 1. Missing closing bracket
+```python
+❌ print("Hello"
+```
+```
+SyntaxError: '(' was never closed
+```
+```python
+✅ print("Hello")
+```
+Every `(` needs a matching `)`.
+
+### 2. Capital letter in `print`
+```python
+❌ Print("Hi")
+```
+```
+NameError: name 'Print' is not defined. Did you mean: 'print'?
+```
+```python
+✅ print("Hi")
+```
+Python is case-sensitive. `print` is always lowercase.
+
+### 3. Forgetting quotes around text
+```python
+❌ print(Hello)
+```
+```
+NameError: name 'Hello' is not defined
+```
+```python
+✅ print("Hello")
+```
+Without quotes, Python thinks `Hello` is a variable name.
+
+### 4. Extra space at the start of a line
+```python
+❌     print("Hi")
+```
+```
+IndentationError: unexpected indent
+```
+```python
+✅ print("Hi")
+```
+Spaces at the start of a line have a meaning in Python. For now, start every line at the left edge.
+
+### 5. Same quote inside the text
+```python
+❌ print("It"s ok")
+```
+```
+SyntaxError: unterminated string literal (detected at line 1)
+```
+```python
+✅ print("It's ok")
+```
+Use double quotes outside when the text has a single quote inside (or the other way round).
+
+---
+
 ## Key ideas
 | Concept | Example | Meaning |
 |---|---|---|
@@ -119,7 +185,41 @@ print(type(age))    # <class 'int'>
 | f-string | `f"Age: {age}"` | Puts variables inside text |
 | type | `type(age)` | Tells you the kind of value |
 
-## Try it yourself
-1. Change `name` and `age` to your own values and run the file again.
-2. Add a new variable `city` and print: `Alex lives in Paris`.
-3. Remove the quotes around `"Alex"` and run it. Read the error message — errors are normal and helpful!
+---
+
+## 🏋️ Exercises
+
+Create each file inside the `lesson-01-install-python` folder and run it. Try first, then check the solution.
+
+### Exercise 1 — About me 🟢 Easy
+Create `ex1_about_me.py` with two variables, `name` and `city`. Using an f-string, print:
+```
+Alex lives in Paris
+```
+✅ Solution: [`solutions/ex1_about_me.py`](solutions/ex1_about_me.py)
+
+### Exercise 2 — Profile card 🟢 Easy
+Create `ex2_profile_card.py` with `name`, `age` and `city`. Print a small card, then the type of each variable:
+```
+----- Profile -----
+Name : Alex
+Age  : 25
+City : Paris
+-------------------
+<class 'str'> <class 'int'> <class 'str'>
+```
+✅ Solution: [`solutions/ex2_profile_card.py`](solutions/ex2_profile_card.py)
+
+### Exercise 3 — Fix the bugs 🟡 Medium
+This code has **3 mistakes**. Copy it into `ex3_fix_the_bugs.py`, run it, read each error, and fix them one by one:
+```python
+Print("Welcome to Python")
+name = Alex
+print(f"Hello, {name}"
+```
+Expected output:
+```
+Welcome to Python
+Hello, Alex
+```
+✅ Solution: [`solutions/ex3_fix_the_bugs.py`](solutions/ex3_fix_the_bugs.py)

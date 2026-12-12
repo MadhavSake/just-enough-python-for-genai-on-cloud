@@ -248,6 +248,105 @@ We are not calling a real AI yet — that comes in a later lesson. But the code 
 
 ---
 
+## ⚠️ Common mistakes
+
+### 1. Joining text and a number with `+`
+```python
+❌ print("Total: " + 62.5)
+```
+```
+TypeError: can only concatenate str (not "float") to str
+```
+```python
+✅ print(f"Total: {62.5}")
+```
+`+` can't join text and numbers. Use an f-string (or `str(62.5)`).
+
+### 2. Doing math on a number stored as text
+```python
+❌ age = "20"
+print(age + 1)
+```
+```
+TypeError: can only concatenate str (not "int") to str
+```
+```python
+✅ age = int("20")
+print(age + 1)
+```
+Convert text to a number with `int()` or `float()` first.
+
+### 3. `int()` on text with a decimal point
+```python
+❌ int("3.5")
+```
+```
+ValueError: invalid literal for int() with base 10: '3.5'
+```
+```python
+✅ int(float("3.5"))
+```
+Convert to `float` first, then to `int`.
+
+### 4. Lowercase `true` / `false`
+```python
+❌ in_stock = true
+```
+```
+NameError: name 'true' is not defined. Did you mean: 'True'?
+```
+```python
+✅ in_stock = True
+```
+`True` and `False` always start with a capital letter.
+
+### 5. Variable name starting with a number
+```python
+❌ 2price = 5
+```
+```
+SyntaxError: invalid decimal literal
+```
+```python
+✅ price2 = 5
+```
+Names can contain numbers, but not at the start.
+
+### 6. Space in a variable name
+```python
+❌ total price = 5
+```
+```
+SyntaxError: invalid syntax
+```
+```python
+✅ total_price = 5
+```
+Use `_` instead of spaces.
+
+### 7. Using a variable before creating it
+```python
+❌ print(f"Total: {total}")
+total = 100
+```
+```
+NameError: name 'total' is not defined
+```
+```python
+✅ total = 100
+print(f"Total: {total}")
+```
+Python runs top to bottom. Create the variable first, then use it.
+
+### 8. The silent bug: no error, wrong answer 🔴
+```python
+replicas = "5"
+print(replicas * 2)     # prints 55, not 10!
+```
+`"5" * 2` repeats the text, so there is **no error**, just a wrong result. These bugs are the hardest to find. Always convert values that arrive as text: `int(replicas) * 2` → `10`.
+
+---
+
 ## Quick recap
 
 | Concept | Example |
@@ -261,25 +360,45 @@ We are not calling a real AI yet — that comes in a later lesson. But the code 
 
 ---
 
-## Exercise 1 — Shopping bill
+## 🏋️ Exercises
 
-Create a new file `bill.py` in this folder with these variables:
-- `item_name` (text), e.g. `"Pen"`
-- `quantity` (whole number), e.g. `5`
-- `price_per_item` (decimal number), e.g. `12.5`
+Create each file inside the `lesson-02-variables-datatypes` folder and run it. Try first, then check the solution.
 
-Using an f-string, print:
-
+### Exercise 1 — Shopping bill 🟢 Easy
+Create `ex1_bill.py` with `item_name` (text, e.g. `"Pen"`), `quantity` (whole number, e.g. `5`) and `price_per_item` (decimal number, e.g. `12.5`). Calculate the total in code and print:
 ```
 You bought 5 Pen. Total price: 62.50
 ```
+✅ Solution: [`solutions/ex1_bill.py`](solutions/ex1_bill.py)
 
-**Bonus:** calculate the total in code — don't type `62.50` yourself.
-
-Run it:
-
-```powershell
-python lesson-02-variables-datatypes\bill.py
+### Exercise 2 — Temperature converter 🟢 Easy
+Create `ex2_temperature.py`. Store `celsius = 36.6`, convert it with the formula `F = C × 9 / 5 + 32`, and print with 2 decimals:
 ```
+36.6°C = 97.88°F
+```
+✅ Solution: [`solutions/ex2_temperature.py`](solutions/ex2_temperature.py)
 
-_Try it yourself first, then check your answer: [`solutions/bill.py`](solutions/bill.py)_
+### Exercise 3 — Cloud server cost 🟡 Medium
+Create `ex3_server_cost.py`. One server costs `0.0416` dollars per hour, you run `3` servers, and a month has `730` hours (make this a **constant**). Print the monthly and yearly cost with commas and 2 decimals:
+```
+Monthly cost for 3 servers: $91.10
+Yearly cost: $1,093.25
+```
+✅ Solution: [`solutions/ex3_server_cost.py`](solutions/ex3_server_cost.py)
+
+### Exercise 4 — Job runtime converter 🟡 Medium
+Create `ex4_time_converter.py`. A job ran for `135` minutes. Use `//` and `%` to print it in hours and minutes:
+```
+The job took 2 hours and 15 minutes
+```
+✅ Solution: [`solutions/ex4_time_converter.py`](solutions/ex4_time_converter.py)
+
+### Exercise 5 — AI request cost estimator 🔴 Hard
+Create `ex5_ai_cost.py`. These values arrive **as text**: `input_tokens_text = "1200"`, `output_tokens_text = "350"`, `requests_per_day_text = "1000"`. Prices (constants): input `0.003` and output `0.015` dollars per 1000 tokens; a month has `30` days.
+Calculate the cost of one request, the monthly cost, and what share of each request's cost comes from output tokens. Print:
+```
+Cost per request : $0.00885
+Monthly cost     : $265.50
+Output share     : 59.3%
+```
+✅ Solution: [`solutions/ex5_ai_cost.py`](solutions/ex5_ai_cost.py)

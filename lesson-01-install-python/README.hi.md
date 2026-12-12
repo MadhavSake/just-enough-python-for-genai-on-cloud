@@ -108,6 +108,72 @@ print(type(age))    # <class 'int'>
 
 ---
 
+## ⚠️ Common mistakes
+
+ये errors आपको अक्सर दिखेंगे। घबराएँ नहीं, error की **last line** पढ़ें, वह बताती है कि गलती क्या है।
+
+### 1. Closing bracket missing
+```python
+❌ print("Hello"
+```
+```
+SyntaxError: '(' was never closed
+```
+```python
+✅ print("Hello")
+```
+हर `(` के साथ एक `)` होना चाहिए।
+
+### 2. `print` में capital letter
+```python
+❌ Print("Hi")
+```
+```
+NameError: name 'Print' is not defined. Did you mean: 'print'?
+```
+```python
+✅ print("Hi")
+```
+Python case-sensitive है। `print` हमेशा lowercase में लिखा जाता है।
+
+### 3. Text के around quotes भूल जाना
+```python
+❌ print(Hello)
+```
+```
+NameError: name 'Hello' is not defined
+```
+```python
+✅ print("Hello")
+```
+Quotes के बिना Python `Hello` को variable name समझता है।
+
+### 4. Line की शुरुआत में extra space
+```python
+❌     print("Hi")
+```
+```
+IndentationError: unexpected indent
+```
+```python
+✅ print("Hi")
+```
+Python में line की शुरुआत के spaces का मतलब होता है। अभी के लिए हर line left edge से start करें।
+
+### 5. Text के अंदर same quote
+```python
+❌ print("It"s ok")
+```
+```
+SyntaxError: unterminated string literal (detected at line 1)
+```
+```python
+✅ print("It's ok")
+```
+Text के अंदर single quote हो तो बाहर double quotes use करें (या उल्टा)।
+
+---
+
 ## Key ideas
 
 | Concept | Example | Meaning |
@@ -120,7 +186,41 @@ print(type(age))    # <class 'int'>
 | f-string | `f"Age: {age}"` | Text के अंदर variable की value डालता है |
 | type | `type(age)` | Value का type बताता है |
 
-## Try it yourself
-1. `name` और `age` में अपनी values डालें और file फिर से run करें।
-2. एक नया variable `city` बनाएँ और print करें: `Alex lives in Paris`।
-3. `"Alex"` से quotes हटाकर run करें और error message पढ़ें। Errors normal हैं और बहुत helpful होते हैं!
+---
+
+## 🏋️ Exercises
+
+हर file `lesson-01-install-python` folder के अंदर बनाएँ और run करें। पहले खुद try करें, फिर solution check करें।
+
+### Exercise 1 — About me 🟢 Easy
+`ex1_about_me.py` बनाएँ जिसमें दो variables हों: `name` और `city`। f-string use करके print करें:
+```
+Alex lives in Paris
+```
+✅ Solution: [`solutions/ex1_about_me.py`](solutions/ex1_about_me.py)
+
+### Exercise 2 — Profile card 🟢 Easy
+`ex2_profile_card.py` बनाएँ जिसमें `name`, `age` और `city` हों। एक छोटा card print करें, फिर हर variable का type:
+```
+----- Profile -----
+Name : Alex
+Age  : 25
+City : Paris
+-------------------
+<class 'str'> <class 'int'> <class 'str'>
+```
+✅ Solution: [`solutions/ex2_profile_card.py`](solutions/ex2_profile_card.py)
+
+### Exercise 3 — Fix the bugs 🟡 Medium
+इस code में **3 mistakes** हैं। इसे `ex3_fix_the_bugs.py` में copy करें, run करें, हर error पढ़ें और एक-एक करके fix करें:
+```python
+Print("Welcome to Python")
+name = Alex
+print(f"Hello, {name}"
+```
+Expected output:
+```
+Welcome to Python
+Hello, Alex
+```
+✅ Solution: [`solutions/ex3_fix_the_bugs.py`](solutions/ex3_fix_the_bugs.py)

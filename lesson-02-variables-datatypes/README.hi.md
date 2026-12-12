@@ -248,6 +248,105 @@ Model       : my-ai-model, max cost per request: $0.0075
 
 ---
 
+## ⚠️ Common mistakes
+
+### 1. Text और number को `+` से जोड़ना
+```python
+❌ print("Total: " + 62.5)
+```
+```
+TypeError: can only concatenate str (not "float") to str
+```
+```python
+✅ print(f"Total: {62.5}")
+```
+`+` text और numbers को नहीं जोड़ सकता। f-string use करें (या `str(62.5)`)।
+
+### 2. Text में stored number पर math करना
+```python
+❌ age = "20"
+print(age + 1)
+```
+```
+TypeError: can only concatenate str (not "int") to str
+```
+```python
+✅ age = int("20")
+print(age + 1)
+```
+पहले `int()` या `float()` से text को number में convert करें।
+
+### 3. Decimal point वाले text पर `int()`
+```python
+❌ int("3.5")
+```
+```
+ValueError: invalid literal for int() with base 10: '3.5'
+```
+```python
+✅ int(float("3.5"))
+```
+पहले `float` में convert करें, फिर `int` में।
+
+### 4. Lowercase `true` / `false`
+```python
+❌ in_stock = true
+```
+```
+NameError: name 'true' is not defined. Did you mean: 'True'?
+```
+```python
+✅ in_stock = True
+```
+`True` और `False` हमेशा capital letter से start होते हैं।
+
+### 5. Number से start होने वाला variable name
+```python
+❌ 2price = 5
+```
+```
+SyntaxError: invalid decimal literal
+```
+```python
+✅ price2 = 5
+```
+Name में numbers हो सकते हैं, लेकिन शुरुआत में नहीं।
+
+### 6. Variable name में space
+```python
+❌ total price = 5
+```
+```
+SyntaxError: invalid syntax
+```
+```python
+✅ total_price = 5
+```
+Space की जगह `_` use करें।
+
+### 7. Variable बनाने से पहले use करना
+```python
+❌ print(f"Total: {total}")
+total = 100
+```
+```
+NameError: name 'total' is not defined
+```
+```python
+✅ total = 100
+print(f"Total: {total}")
+```
+Python top से bottom run होता है। पहले variable बनाएँ, फिर use करें।
+
+### 8. Silent bug: error नहीं, लेकिन answer गलत 🔴
+```python
+replicas = "5"
+print(replicas * 2)     # 55 print होगा, 10 नहीं!
+```
+`"5" * 2` text को repeat करता है, इसलिए **कोई error नहीं आता**, बस result गलत होता है। ऐसे bugs ढूँढना सबसे मुश्किल होता है। Text में आने वाली values को हमेशा convert करें: `int(replicas) * 2` → `10`।
+
+---
+
 ## Quick recap
 
 | Concept | Example |
@@ -261,25 +360,45 @@ Model       : my-ai-model, max cost per request: $0.0075
 
 ---
 
-## Exercise 1: Shopping bill
+## 🏋️ Exercises
 
-इसी folder में `bill.py` नाम की new file बनाएँ, जिसमें ये variables हों:
-- `item_name` (text), जैसे `"Pen"`
-- `quantity` (whole number), जैसे `5`
-- `price_per_item` (decimal number), जैसे `12.5`
+हर file `lesson-02-variables-datatypes` folder के अंदर बनाएँ और run करें। पहले खुद try करें, फिर solution check करें।
 
-f-string use करके यह print करें:
-
+### Exercise 1 — Shopping bill 🟢 Easy
+`ex1_bill.py` बनाएँ जिसमें `item_name` (text, जैसे `"Pen"`), `quantity` (whole number, जैसे `5`) और `price_per_item` (decimal number, जैसे `12.5`) हों। Total को code में calculate करें और print करें:
 ```
 You bought 5 Pen. Total price: 62.50
 ```
+✅ Solution: [`solutions/ex1_bill.py`](solutions/ex1_bill.py)
 
-**Bonus:** total को code में calculate करें। `62.50` खुद type न करें।
-
-Run करने के लिए:
-
-```powershell
-python lesson-02-variables-datatypes\bill.py
+### Exercise 2 — Temperature converter 🟢 Easy
+`ex2_temperature.py` बनाएँ। `celsius = 36.6` store करें, formula `F = C × 9 / 5 + 32` से convert करें, और 2 decimals के साथ print करें:
 ```
+36.6°C = 97.88°F
+```
+✅ Solution: [`solutions/ex2_temperature.py`](solutions/ex2_temperature.py)
 
-_पहले खुद try करें, फिर अपना answer यहाँ check करें: [`solutions/bill.py`](solutions/bill.py)_
+### Exercise 3 — Cloud server cost 🟡 Medium
+`ex3_server_cost.py` बनाएँ। एक server की cost `0.0416` dollars per hour है, आप `3` servers चलाते हैं, और एक month में `730` hours होते हैं (इसे **constant** बनाएँ)। Monthly और yearly cost को commas और 2 decimals के साथ print करें:
+```
+Monthly cost for 3 servers: $91.10
+Yearly cost: $1,093.25
+```
+✅ Solution: [`solutions/ex3_server_cost.py`](solutions/ex3_server_cost.py)
+
+### Exercise 4 — Job runtime converter 🟡 Medium
+`ex4_time_converter.py` बनाएँ। एक job `135` minutes चला। `//` और `%` use करके इसे hours और minutes में print करें:
+```
+The job took 2 hours and 15 minutes
+```
+✅ Solution: [`solutions/ex4_time_converter.py`](solutions/ex4_time_converter.py)
+
+### Exercise 5 — AI request cost estimator 🔴 Hard
+`ex5_ai_cost.py` बनाएँ। ये values **text में** आती हैं: `input_tokens_text = "1200"`, `output_tokens_text = "350"`, `requests_per_day_text = "1000"`। Prices (constants): input `0.003` और output `0.015` dollars per 1000 tokens; एक month में `30` days।
+एक request की cost, monthly cost, और हर request की cost में output tokens का share कितना है, यह calculate करें। Print करें:
+```
+Cost per request : $0.00885
+Monthly cost     : $265.50
+Output share     : 59.3%
+```
+✅ Solution: [`solutions/ex5_ai_cost.py`](solutions/ex5_ai_cost.py)
