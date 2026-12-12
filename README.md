@@ -48,6 +48,7 @@ python lesson-01-install-python\hello.py
 | 09 | 🛠️ Project #1: Cloud Cost Estimator CLI | [lesson-09-project-cost-estimator](lesson-09-project-cost-estimator/) |
 | 10 | Working with Files | [lesson-10-files](lesson-10-files/) |
 | 11 | JSON & YAML: The Language of Cloud and AI | [lesson-11-json-yaml](lesson-11-json-yaml/) |
+| 12 | Error Handling: Scripts That Don't Crash | [lesson-12-error-handling](lesson-12-error-handling/) |
 
 ## Conventions
 - Commits: `lesson-NN: short description`

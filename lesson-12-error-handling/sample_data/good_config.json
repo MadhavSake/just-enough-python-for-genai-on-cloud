@@ -1,0 +1,5 @@
+{
+  "app": "payments-api",
+  "region": "ap-south-1",
+  "replicas": 3
+}
