@@ -1,0 +1,4 @@
+Kubernetes is a system for running containers across many servers.
+A pod is the smallest unit in Kubernetes and can hold one or more containers.
+When a pod uses more memory than its limit, Kubernetes restarts it.
+You can see why a pod restarted with the command kubectl describe pod.

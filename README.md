@@ -46,6 +46,7 @@ python lesson-01-install-python\hello.py
 | 07 | Dictionaries & Sets: Data with Labels | [lesson-07-dicts-sets](lesson-07-dicts-sets/) |
 | 08 | Functions: Writing Reusable Code | [lesson-08-functions](lesson-08-functions/) |
 | 09 | 🛠️ Project #1: Cloud Cost Estimator CLI | [lesson-09-project-cost-estimator](lesson-09-project-cost-estimator/) |
+| 10 | Working with Files | [lesson-10-files](lesson-10-files/) |
 
 ## Conventions
 - Commits: `lesson-NN: short description`

@@ -1,0 +1,6 @@
+name,region,env,cpu_percent,cost_per_hour
+web-1,ap-south-1,prod,45.0,0.096
+web-2,ap-south-1,prod,93.5,0.096
+db-1,ap-south-1,prod,78.0,0.192
+cache-1,us-east-1,prod,30.0,0.0416
+dev-1,us-east-1,dev,12.5,0.0208

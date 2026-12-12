@@ -1,0 +1,12 @@
+2026-12-12 10:00:01 INFO payments-api Server started on port 8080
+2026-12-12 10:00:05 INFO payments-api Connected to database
+2026-12-12 10:01:12 WARNING payments-api Slow response: 1800 ms
+2026-12-12 10:02:30 ERROR payments-api Database timeout after 30 s
+2026-12-12 10:02:31 INFO payments-api Retrying database connection
+2026-12-12 10:02:35 INFO payments-api Connected to database
+2026-12-12 10:05:44 ERROR auth-service Invalid token for user 1042
+2026-12-12 10:06:10 WARNING auth-service Too many login attempts
+2026-12-12 10:08:02 INFO auth-service Token refreshed
+2026-12-12 10:09:15 ERROR payments-api Disk usage at 95%
+2026-12-12 10:10:00 INFO payments-api Health check OK
+2026-12-12 10:12:47 ERROR auth-service Database timeout after 30 s

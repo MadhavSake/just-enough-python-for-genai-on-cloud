@@ -21,3 +21,6 @@ service-account*.json
 .idea/
 .DS_Store
 Thumbs.db
+
+# Files created by lesson scripts
+output/

@@ -1,0 +1,5 @@
+RAG stands for Retrieval Augmented Generation.
+First, your documents are split into small chunks.
+When a user asks a question, the most relevant chunks are found.
+Those chunks are added to the prompt, so the AI answers from your own data.
+This reduces made-up answers and keeps responses up to date.
