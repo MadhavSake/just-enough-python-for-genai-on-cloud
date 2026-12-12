@@ -1,10 +1,10 @@
-# Episode 01 — Windows पर Python Install करें और पहला Program लिखें
+# Lesson 01 — Windows पर Python Install करें और पहला Program लिखें
 
 🌐 [English](README.md) | **हिंदी**
 
-कोई coding experience नहीं चाहिए। यह episode बिल्कुल zero से start होता है।
+कोई coding experience नहीं चाहिए। यह lesson बिल्कुल zero से start होता है।
 
-## इस episode में आप सीखेंगे
+## इस lesson में आप सीखेंगे
 - Program क्या होता है
 - Windows पर Python और code editor कैसे install करें
 - अपनी पहली Python file कैसे लिखें और run करें
@@ -54,9 +54,9 @@ python --version
    Last command folder को VS Code में open कर देती है।
 
 ## Step 5 — अपना पहला program run करें
-VS Code में `ep01-intro-setup\hello.py` open करें, फिर terminal open करें (**View → Terminal**) और run करें:
+VS Code में `lesson-01-install-python\hello.py` open करें, फिर terminal open करें (**View → Terminal**) और run करें:
 ```powershell
-python ep01-intro-setup\hello.py
+python lesson-01-install-python\hello.py
 ```
 
 ## Expected output

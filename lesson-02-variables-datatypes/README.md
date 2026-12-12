@@ -1,11 +1,11 @@
-# Episode 02 — Variables, Data Types & f-strings
+# Lesson 02 — Variables, Data Types & f-strings
 
 🌐 **English** | [हिंदी](README.hi.md)
 
 Lesson code: [`variables.py`](variables.py)
 
 ```powershell
-python ep02-variables-datatypes\variables.py
+python lesson-02-variables-datatypes\variables.py
 ```
 Run it, then read each section below and match the output with the code that printed it.
 
@@ -171,7 +171,7 @@ You bought 5 Pen. Total price: 62.50
 Run it:
 
 ```powershell
-python ep02-variables-datatypes\bill.py
+python lesson-02-variables-datatypes\bill.py
 ```
 
-_Solution will be added after the episode is published._
+_Try it yourself first — the solution will be added later._

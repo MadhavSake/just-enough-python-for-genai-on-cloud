@@ -1,5 +1,5 @@
-# Episode 01 - Your first Python program
-# Run it (Windows):  python ep01-intro-setup\hello.py
+# Lesson 01 - Your first Python program
+# Run it (Windows):  python lesson-01-install-python\hello.py
 
 # Lines that start with # are "comments".
 # Python ignores them - they are notes for humans.

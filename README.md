@@ -7,20 +7,20 @@ Learn **just enough Python** to build and deploy **Generative AI apps on AWS and
 - Anyone who wants practical Python for GenAI and the cloud, without heavy theory or math
 
 ## How to use this repo
-- Every episode has its own folder: `epNN-topic\`
+- Every lesson has its own folder: `lesson-NN-topic\`
 - Each folder has a `README.md` (explanation + exercises) and the code
 - Code is written and tested for **Windows** (also works on Mac/Linux with `python3`)
-- New here? Start with **[Episode 01](ep01-intro-setup/)** — it shows how to install Python on Windows
+- New here? Start with **[Lesson 01](lesson-01-install-python/)** — it shows how to install Python on Windows
 
 ```powershell
 git clone https://github.com/MadhavSake/just-enough-python-for-genai-on-cloud.git
 cd just-enough-python-for-genai-on-cloud
-python ep01-intro-setup\hello.py
+python lesson-01-install-python\hello.py
 ```
 
 ## Roadmap
 
-| Phase | Episodes | Topics |
+| Phase | Lessons | Topics |
 |---|---|---|
 | 0 · Start | 01 | Install Python on Windows, your first program |
 | 1 · Python Basics | 02–09 | Variables & types, strings, lists, dictionaries, conditions, loops, functions, **Project #1** |
@@ -28,15 +28,15 @@ python ep01-intro-setup\hello.py
 | 3 · Python on the Cloud | 17–20 | AWS with boto3, Google Cloud Python SDK, **Project #3** |
 | 4 · GenAI on Cloud | 21–30 | pandas, Amazon Bedrock, Vertex AI, prompts, embeddings, RAG, FastAPI, deployment, AI agents |
 
-## Episodes
+## Lessons
 
-| # | Episode | Code |
+| # | Lesson | Code |
 |---|---|---|
-| 01 | Install Python on Windows & Write Your First Program | [ep01-intro-setup](ep01-intro-setup/) |
-| 02 | Variables, Data Types & f-strings | [ep02-variables-datatypes](ep02-variables-datatypes/) |
+| 01 | Install Python on Windows & Write Your First Program | [lesson-01-install-python](lesson-01-install-python/) |
+| 02 | Variables, Data Types & f-strings | [lesson-02-variables-datatypes](lesson-02-variables-datatypes/) |
 
 ## Conventions
-- Commits: `epNN: short description`
+- Commits: `lesson-NN: short description`
 - **Never commit passwords, API keys or cloud credentials** — keep them in a local `.env` file (it is gitignored)
 
 ## License

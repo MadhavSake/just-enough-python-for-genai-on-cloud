@@ -1,5 +1,5 @@
-# Episode 02 - Variables, Data Types & f-strings
-# Run it (Windows):  python ep02-variables-datatypes\variables.py
+# Lesson 02 - Variables, Data Types & f-strings
+# Run it (Windows):  python lesson-02-variables-datatypes\variables.py
 
 # ---------------------------------------------------------------
 # 1. Variables and the 4 basic data types

@@ -1,8 +1,8 @@
-# Episode 01 — Install Python on Windows & Write Your First Program
+# Lesson 01 — Install Python on Windows & Write Your First Program
 
 🌐 **English** | [हिंदी](README.hi.md)
 
-No coding experience needed. This episode starts from absolute zero.
+No coding experience needed. This lesson starts from absolute zero.
 
 ## What you'll learn
 - What a program is
@@ -36,7 +36,7 @@ python --version
 You should see something like `Python 3.13.x`.
 
 > If you see *"Python was not found"* or the Microsoft Store opens, try `py --version`.
-> If that works, use `py` instead of `python` in every command of this series.
+> If that works, use `py` instead of `python` in every command of this course.
 
 ## Step 3 — Install a code editor (VS Code)
 1. Download **Visual Studio Code** from **https://code.visualstudio.com/** and install it.
@@ -54,9 +54,9 @@ You should see something like `Python 3.13.x`.
    The last command opens the folder in VS Code.
 
 ## Step 5 — Run your first program
-In VS Code, open `ep01-intro-setup\hello.py`, then open the terminal (**View → Terminal**) and run:
+In VS Code, open `lesson-01-install-python\hello.py`, then open the terminal (**View → Terminal**) and run:
 ```powershell
-python ep01-intro-setup\hello.py
+python lesson-01-install-python\hello.py
 ```
 
 ## Expected output
