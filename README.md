@@ -45,6 +45,7 @@ python lesson-01-install-python\hello.py
 | 06 | Loops: Repeating Work | [lesson-06-loops](lesson-06-loops/) |
 | 07 | Dictionaries & Sets: Data with Labels | [lesson-07-dicts-sets](lesson-07-dicts-sets/) |
 | 08 | Functions: Writing Reusable Code | [lesson-08-functions](lesson-08-functions/) |
+| 09 | 🛠️ Project #1: Cloud Cost Estimator CLI | [lesson-09-project-cost-estimator](lesson-09-project-cost-estimator/) |
 
 ## Conventions
 - Commits: `lesson-NN: short description`
