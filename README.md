@@ -41,6 +41,7 @@ python lesson-01-install-python\hello.py
 | 02 | Variables, Data Types & f-strings | [lesson-02-variables-datatypes](lesson-02-variables-datatypes/) |
 | 03 | Strings: Working with Text | [lesson-03-strings](lesson-03-strings/) |
 | 04 | Lists & Tuples: Storing Many Values | [lesson-04-lists-tuples](lesson-04-lists-tuples/) |
+| 05 | if / else: Making Decisions | [lesson-05-if-else](lesson-05-if-else/) |
 
 ## Conventions
 - Commits: `lesson-NN: short description`
