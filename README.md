@@ -42,6 +42,7 @@ python lesson-01-install-python\hello.py
 | 03 | Strings: Working with Text | [lesson-03-strings](lesson-03-strings/) |
 | 04 | Lists & Tuples: Storing Many Values | [lesson-04-lists-tuples](lesson-04-lists-tuples/) |
 | 05 | if / else: Making Decisions | [lesson-05-if-else](lesson-05-if-else/) |
+| 06 | Loops: Repeating Work | [lesson-06-loops](lesson-06-loops/) |
 
 ## Conventions
 - Commits: `lesson-NN: short description`
