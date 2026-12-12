@@ -12,6 +12,7 @@ Each topic has its own file. Run them one by one, in order:
 | 4 | Type conversion | [`04_type_conversion.py`](04_type_conversion.py) |
 | 5 | f-strings | [`05_f_strings.py`](05_f_strings.py) |
 | 6 | Naming rules | [`06_naming_rules.py`](06_naming_rules.py) |
+| 7 | Real-world example | [`07_real_world_example.py`](07_real_world_example.py) |
 
 ```powershell
 python lesson-02-variables-datatypes\01_variables.py
@@ -40,6 +41,20 @@ quantity = 3
 quantity = 4      # the box now holds 4; the 3 is gone
 ```
 
+### 🌍 Where is this used in real projects?
+Variables keep settings in one place, so you don't type the same value again and again.
+
+- **Cloud:** region, bucket name, server name
+  ```python
+  region = "ap-south-1"
+  bucket_name = "my-app-logs"
+  ```
+- **GenAI:** which AI model to use, and the user's question
+  ```python
+  model_name = "my-ai-model"
+  user_question = "Summarize this log file"
+  ```
+
 ---
 
 ## 2. Data types — what kind of value is it?
@@ -64,6 +79,16 @@ print(price, type(price))    # 49.5 <class 'float'>
 ⚠️ `"3"` and `3` are different: the first is text, the second is a number.
 ⚠️ `True` and `False` need a capital first letter. `true` gives an error.
 
+### 🌍 Where is this used in real projects?
+| Type | Cloud example | GenAI example |
+|---|---|---|
+| `str` | server ID, file path, region | the prompt you send to the AI, the AI's answer |
+| `int` | number of servers, retry count | `max_tokens` (max length of the AI's answer) |
+| `float` | cost per hour, CPU usage `0.75` | `temperature = 0.7` (how creative the AI is) |
+| `bool` | `encryption_enabled = True` | `stream = False` (show the answer word by word or all at once) |
+
+💡 Cloud and AI services need the **correct type**. Send `"0.7"` (text) where `0.7` (float) is expected and you get an error.
+
 ---
 
 ## 3. Doing math
@@ -85,6 +110,15 @@ total = quantity * price     # 4 × 49.5 = 198.0
 | `**` | Power | `2 ** 3` | 8 (2 × 2 × 2) |
 
 💡 A common use of `%`: if `number % 2` is `0`, the number is even.
+
+### 🌍 Where is this used in real projects?
+- **Cloud:**
+  - Monthly server cost: `cost_per_hour * 24 * 30`
+  - Disk usage %: `used_gb / total_gb * 100`
+  - Batches: 1000 files in groups of 100 → `1000 // 100` = 10 batches
+- **GenAI:**
+  - AI cost: `(tokens_used / 1000) * price_per_1k_tokens`
+  - Splitting a big document into small pieces (chunks): `total_characters // chunk_size`
 
 ---
 
@@ -111,6 +145,16 @@ print(age_text + 1)   # ❌ TypeError: you can't add text and a number
 | `int()` | Makes a whole number | `int("20")` → `20` · `int(9.99)` → `9` (cuts the decimal, does not round) |
 | `float()` | Makes a decimal number | `float("3.75")` → `3.75` |
 | `str()` | Makes text | `str(100)` → `"100"` |
+
+### 🌍 Where is this used in real projects?
+This is one of the most used topics in real code. Values from **settings, config files, command-line input and web services often arrive as text**.
+
+- **Cloud:** apps get settings from *environment variables* (you'll learn them later). They are always text:
+  ```python
+  replicas_text = "3"            # came from a setting, so it is text
+  replicas = int(replicas_text)  # convert before doing math
+  ```
+- **GenAI:** an AI always answers in text. Ask it *"rate this from 1 to 10"* and you get `"8"`, not `8`. Use `int()` before comparing or adding.
 
 ---
 
@@ -141,6 +185,17 @@ print(f"Math inside braces: {quantity * price}")   # 198.0
 
 💡 `:.2f` is the one you'll use most — perfect for prices.
 
+### 🌍 Where is this used in real projects?
+- **Cloud:**
+  - Resource names: `f"{env}-{app}-bucket"` → `prod-payments-bucket`
+  - Log messages: `f"Deployed {app} version {version}"`
+  - Cost reports: `f"Monthly cost: ${cost:,.2f}"` → `Monthly cost: $1,234.50`
+  - File paths in cloud storage: `f"s3://{bucket}/logs/{date}/app.log"`
+- **GenAI:** **building prompts** — the most common use of f-strings in AI apps:
+  ```python
+  prompt = f"You are a cloud expert. Explain this error in simple words: {error_message}"
+  ```
+
 ---
 
 ## 6. Rules for naming variables
@@ -158,6 +213,36 @@ print(f"Math inside braces: {quantity * price}")   # 198.0
 TAX_RATE = 0.18
 print(f"Tax: {total * TAX_RATE:.2f}")    # Tax: 35.64
 ```
+
+### 🌍 Where is this used in real projects?
+- **Constants** hold settings that don't change while the program runs:
+  `MAX_RETRIES = 3`, `DEFAULT_REGION = "ap-south-1"`, `MODEL_NAME = "my-ai-model"`, `MAX_TOKENS = 500`
+- **Good names** matter in teams: everyone understands `server_count`, nobody understands `sc`. Code reviews in real companies check this.
+
+---
+
+## 7. Real-world example: everything together
+
+▶️ Code: [`07_real_world_example.py`](07_real_world_example.py) · Run: `python lesson-02-variables-datatypes\07_real_world_example.py`
+
+A small script that prepares a request to an AI model about cloud errors. It uses **every topic from this lesson**:
+
+| Topic | Line in the code |
+|---|---|
+| Constants | `MAX_TOKENS = 500` |
+| Variables + types | `region = "ap-south-1"`, `auto_restart = True` |
+| Type conversion | `error_count = int(error_count_text)` |
+| Math | `max_cost = (MAX_TOKENS / 1000) * PRICE_PER_1K_TOKENS` |
+| f-strings | `prompt = f"The service {service} in {region} had {error_count} errors..."` |
+
+Output:
+```
+Bucket name : prod-payments-api-logs
+Auto restart: True
+Prompt      : The service payments-api in ap-south-1 had 12 errors in the last hour. Suggest next steps.
+Model       : my-ai-model, max cost per request: $0.0075
+```
+We are not calling a real AI yet — that comes in a later lesson. But the code that prepares the request looks exactly like this.
 
 ---
 

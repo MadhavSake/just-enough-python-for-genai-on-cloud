@@ -12,6 +12,7 @@
 | 4 | Type conversion | [`04_type_conversion.py`](04_type_conversion.py) |
 | 5 | f-strings | [`05_f_strings.py`](05_f_strings.py) |
 | 6 | Naming rules | [`06_naming_rules.py`](06_naming_rules.py) |
+| 7 | Real-world example | [`07_real_world_example.py`](07_real_world_example.py) |
 
 ```powershell
 python lesson-02-variables-datatypes\01_variables.py
@@ -40,6 +41,20 @@ quantity = 3
 quantity = 4      # अब box में 4 है, पुराना 3 हट गया
 ```
 
+### 🌍 Real projects में इसका use कहाँ होता है?
+Variables से settings एक ही जगह रहती हैं, ताकि same value बार-बार type न करनी पड़े।
+
+- **Cloud:** region, bucket name, server name
+  ```python
+  region = "ap-south-1"
+  bucket_name = "my-app-logs"
+  ```
+- **GenAI:** कौन सा AI model use करना है, और user का question
+  ```python
+  model_name = "my-ai-model"
+  user_question = "Summarize this log file"
+  ```
+
 ---
 
 ## 2. Data types: value किस type की है?
@@ -64,6 +79,16 @@ print(price, type(price))    # 49.5 <class 'float'>
 ⚠️ `"3"` और `3` same नहीं हैं। पहला text है, दूसरा number।
 ⚠️ `True` और `False` का first letter capital होना चाहिए। `true` लिखने पर error आएगा।
 
+### 🌍 Real projects में इसका use कहाँ होता है?
+| Type | Cloud example | GenAI example |
+|---|---|---|
+| `str` | server ID, file path, region | AI को भेजा गया prompt, AI का answer |
+| `int` | servers की count, retry count | `max_tokens` (AI के answer की max length) |
+| `float` | cost per hour, CPU usage `0.75` | `temperature = 0.7` (AI कितना creative होगा) |
+| `bool` | `encryption_enabled = True` | `stream = False` (answer word by word दिखाना है या एक साथ) |
+
+💡 Cloud और AI services को **correct type** चाहिए। जहाँ `0.7` (float) चाहिए वहाँ `"0.7"` (text) भेजेंगे तो error आएगा।
+
 ---
 
 ## 3. Math
@@ -85,6 +110,15 @@ total = quantity * price     # 4 × 49.5 = 198.0
 | `**` | Power | `2 ** 3` | 8 (2 × 2 × 2) |
 
 💡 `%` का common use: अगर `number % 2` का result `0` है, तो number even है।
+
+### 🌍 Real projects में इसका use कहाँ होता है?
+- **Cloud:**
+  - Server की monthly cost: `cost_per_hour * 24 * 30`
+  - Disk usage %: `used_gb / total_gb * 100`
+  - Batches: 1000 files को 100-100 के groups में → `1000 // 100` = 10 batches
+- **GenAI:**
+  - AI की cost: `(tokens_used / 1000) * price_per_1k_tokens`
+  - बड़े document को छोटे pieces (chunks) में divide करना: `total_characters // chunk_size`
 
 ---
 
@@ -111,6 +145,16 @@ print(age_text + 1)   # ❌ TypeError: text और number को add नही�
 | `int()` | Whole number बनाता है | `int("20")` → `20` · `int(9.99)` → `9` (decimal part cut हो जाता है, round नहीं होता) |
 | `float()` | Decimal number बनाता है | `float("3.75")` → `3.75` |
 | `str()` | Text बनाता है | `str(100)` → `"100"` |
+
+### 🌍 Real projects में इसका use कहाँ होता है?
+Real code में यह सबसे ज़्यादा use होने वाले topics में से एक है। **Settings, config files, command-line input और web services से values अक्सर text में आती हैं।**
+
+- **Cloud:** apps अपनी settings *environment variables* से लेती हैं (ये आप आगे सीखेंगे)। ये हमेशा text होते हैं:
+  ```python
+  replicas_text = "3"            # setting से आया, इसलिए text है
+  replicas = int(replicas_text)  # math से पहले convert करें
+  ```
+- **GenAI:** AI हमेशा text में answer देता है। उससे *"1 से 10 में rating दो"* पूछेंगे तो `"8"` आएगा, `8` नहीं। Compare या add करने से पहले `int()` use करें।
 
 ---
 
@@ -141,6 +185,17 @@ print(f"Math inside braces: {quantity * price}")   # 198.0
 
 💡 सबसे ज़्यादा `:.2f` use होता है, खासकर price दिखाने के लिए।
 
+### 🌍 Real projects में इसका use कहाँ होता है?
+- **Cloud:**
+  - Resource names: `f"{env}-{app}-bucket"` → `prod-payments-bucket`
+  - Log messages: `f"Deployed {app} version {version}"`
+  - Cost reports: `f"Monthly cost: ${cost:,.2f}"` → `Monthly cost: $1,234.50`
+  - Cloud storage में file path: `f"s3://{bucket}/logs/{date}/app.log"`
+- **GenAI:** **prompts बनाना**, AI apps में f-strings का सबसे common use:
+  ```python
+  prompt = f"You are a cloud expert. Explain this error in simple words: {error_message}"
+  ```
+
 ---
 
 ## 6. Variable names के rules
@@ -158,6 +213,36 @@ print(f"Math inside braces: {quantity * price}")   # 198.0
 TAX_RATE = 0.18
 print(f"Tax: {total * TAX_RATE:.2f}")    # Tax: 35.64
 ```
+
+### 🌍 Real projects में इसका use कहाँ होता है?
+- **Constants** में वो settings रखते हैं जो program चलते समय change नहीं होतीं:
+  `MAX_RETRIES = 3`, `DEFAULT_REGION = "ap-south-1"`, `MODEL_NAME = "my-ai-model"`, `MAX_TOKENS = 500`
+- Team में **अच्छे names** बहुत important हैं: `server_count` सबको समझ आता है, `sc` किसी को नहीं। Real companies में code review में यह check होता है।
+
+---
+
+## 7. Real-world example: सब कुछ एक साथ
+
+▶️ Code: [`07_real_world_example.py`](07_real_world_example.py) · Run: `python lesson-02-variables-datatypes\07_real_world_example.py`
+
+एक छोटा script जो cloud errors के बारे में AI model के लिए request तैयार करता है। इसमें **इस lesson का हर topic** use हुआ है:
+
+| Topic | Code की line |
+|---|---|
+| Constants | `MAX_TOKENS = 500` |
+| Variables + types | `region = "ap-south-1"`, `auto_restart = True` |
+| Type conversion | `error_count = int(error_count_text)` |
+| Math | `max_cost = (MAX_TOKENS / 1000) * PRICE_PER_1K_TOKENS` |
+| f-strings | `prompt = f"The service {service} in {region} had {error_count} errors..."` |
+
+Output:
+```
+Bucket name : prod-payments-api-logs
+Auto restart: True
+Prompt      : The service payments-api in ap-south-1 had 12 errors in the last hour. Suggest next steps.
+Model       : my-ai-model, max cost per request: $0.0075
+```
+अभी हम real AI call नहीं कर रहे, वह आगे के lesson में आएगा। लेकिन request तैयार करने वाला code बिल्कुल ऐसा ही दिखता है।
 
 ---
 
