@@ -28,7 +28,7 @@ python lesson-01-install-python\hello.py
 | Phase | Lessons | Topics |
 |---|---|---|
 | 0 · Start | 01 | Install Python on Windows, your first program |
-| 1 · Python Basics | 02–09 | Variables & types, strings, lists, dictionaries, conditions, loops, functions, **Project #1** |
+| 1 · Python Basics | 02–09 | Variables & types, strings, lists & tuples, if/else, loops, dictionaries & sets, functions, **Project #1** |
 | 2 · Real-world Python | 10–16 | Files, JSON/YAML, errors, modules & packages, calling web APIs, classes, **Project #2** |
 | 3 · Python on the Cloud | 17–20 | AWS with boto3, Google Cloud Python SDK, **Project #3** |
 | 4 · GenAI on Cloud | 21–30 | pandas, Amazon Bedrock, Vertex AI, prompts, embeddings, RAG, FastAPI, deployment, AI agents |
@@ -40,6 +40,7 @@ python lesson-01-install-python\hello.py
 | 01 | Install Python on Windows & Write Your First Program | [lesson-01-install-python](lesson-01-install-python/) |
 | 02 | Variables, Data Types & f-strings | [lesson-02-variables-datatypes](lesson-02-variables-datatypes/) |
 | 03 | Strings: Working with Text | [lesson-03-strings](lesson-03-strings/) |
+| 04 | Lists & Tuples: Storing Many Values | [lesson-04-lists-tuples](lesson-04-lists-tuples/) |
 
 ## Conventions
 - Commits: `lesson-NN: short description`
