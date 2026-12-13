@@ -585,4 +585,4 @@ Saved: output/running_cost.json
 
 ---
 
-➡️ **Next:** Lesson 18 — **S3 और EC2** के साथ boto3 hands-on: files upload और download, presigned URLs, servers start और stop — clean-up steps के साथ, ताकि कुछ भी पैसे खाता न रहे।
+➡️ **Next:** [Lesson 18](../lesson-18-boto3-s3-ec2/) — **S3 और EC2** के साथ boto3 hands-on: files upload और download, presigned URLs, servers start और stop — clean-up steps के साथ, ताकि कुछ भी पैसे खाता न रहे।
