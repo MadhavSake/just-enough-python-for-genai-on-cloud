@@ -154,7 +154,7 @@ Many list/describe APIs return results one page at a time. If you read only one 
 <details>
 <summary>👀 Show answer</summary>
 
-Yes: it retries throttling and temporary errors with exponential backoff. Configure it with `botocore.config.Config(retries={"mode": "standard", "max_attempts": 5}, connect_timeout=5, read_timeout=15)` and pass `config=` when creating the client. Modes: `legacy` (older default), `standard`, `adaptive` (also rate-limits on the client side).
+Yes: it retries throttling and temporary errors with exponential backoff. Configure it with `botocore.config.Config(retries={"mode": "standard", "max_attempts": 5}, connect_timeout=5, read_timeout=15)` and pass `config=` when creating the client. Modes: `legacy` (the old behaviour), `standard` (the default in current versions), `adaptive` (also rate-limits on the client side).
 
 </details>
 

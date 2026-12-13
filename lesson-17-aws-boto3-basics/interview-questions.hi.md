@@ -154,7 +154,7 @@ Amazon Resource Name: किसी भी AWS resource का unique name, `arn:
 <details>
 <summary>👀 Answer देखें</summary>
 
-हाँ: throttling और temporary errors को exponential backoff के साथ retry करता है। `botocore.config.Config(retries={"mode": "standard", "max_attempts": 5}, connect_timeout=5, read_timeout=15)` से configure करो और client बनाते समय `config=` pass करो। Modes: `legacy` (पुराना default), `standard`, `adaptive` (client की तरफ़ rate-limit भी करता है)।
+हाँ: throttling और temporary errors को exponential backoff के साथ retry करता है। `botocore.config.Config(retries={"mode": "standard", "max_attempts": 5}, connect_timeout=5, read_timeout=15)` से configure करो और client बनाते समय `config=` pass करो। Modes: `legacy` (पुराना behaviour), `standard` (current versions में default), `adaptive` (client की तरफ़ rate-limit भी करता है)।
 
 </details>
 
