@@ -1,0 +1,4 @@
+google-cloud-storage>=3.0
+google-cloud-compute>=1.30
+# Optional: practise Cloud Storage without a Google Cloud account (see README, "Practice mode")
+gcp-storage-emulator>=2024.0

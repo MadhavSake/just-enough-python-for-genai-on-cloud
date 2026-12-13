@@ -507,4 +507,4 @@ Real AWS पर cost: दो `t3.micro` कुछ minutes के लिए — �
 
 🧹 **खत्म?** `python lesson-18-boto3-s3-ec2\06_cleanup.py` — फिर एक बार EC2 और S3 consoles खुद check करो। भरोसा करो, पर verify भी करो।
 
-➡️ **Next:** Lesson 19 — यही ideas **Google Cloud** पर: Google Cloud Python libraries के साथ Cloud Storage और Compute Engine।
+➡️ **Next:** [Lesson 19](../lesson-19-google-cloud-python/) — यही ideas **Google Cloud** पर: Google Cloud Python libraries के साथ Cloud Storage और Compute Engine।
