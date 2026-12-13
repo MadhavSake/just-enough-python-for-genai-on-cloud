@@ -59,6 +59,7 @@ python -m pip install -r requirements.txt
 | 12 | Error Handling: Scripts That Don't Crash | [lesson-12-error-handling](lesson-12-error-handling/) |
 | 13 | Modules, `pip` and Virtual Environments | [lesson-13-modules-pip-venv](lesson-13-modules-pip-venv/) |
 | 14 | Web APIs with `requests` | [lesson-14-web-apis](lesson-14-web-apis/) |
+| 15 | Classes: Understanding SDK Objects | [lesson-15-classes](lesson-15-classes/) |
 
 ## Conventions
 - Commits: `lesson-NN: short description`
