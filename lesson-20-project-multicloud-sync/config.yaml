@@ -1,0 +1,25 @@
+# What to back up, and where. No secrets here - credentials come from aws login / gcloud ADC.
+source_folder: sample_data          # relative to THIS file
+exclude: ["*.tmp", "*.bak", ".DS_Store", "__pycache__/*"]
+
+targets:
+  - name: local-copy               # a folder on your computer: works with no cloud at all
+    provider: local
+    location: output/local_backup
+    prefix: knowledge-base/
+    enabled: true
+
+  - name: aws
+    provider: s3
+    location: ${SYNC_S3_BUCKET}      # read from an environment variable
+    prefix: knowledge-base/
+    enabled: false                   # set to true when you have a bucket (see README)
+
+  - name: gcp
+    provider: gcs
+    location: ${SYNC_GCS_BUCKET}
+    prefix: knowledge-base/
+    enabled: false
+
+safety:
+  delete_extra: false               # delete remote files that no longer exist locally?

@@ -1,0 +1,2 @@
+[{"q": "What is a bucket?", "a": "A container for files in S3 or Cloud Storage."},
+ {"q": "What is RAG?", "a": "Retrieval-augmented generation: the model answers using documents you give it."}]

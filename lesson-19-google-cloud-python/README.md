@@ -592,4 +592,4 @@ Works with both real clouds, or in practice mode with **both** emulators running
 
 🧹 **Finished?** `python lesson-19-google-cloud-python\06_cleanup.py` — then glance at **Cloud Storage** and **Compute Engine → VM instances / Disks** in the console.
 
-➡️ **Next:** Lesson 20 — **Project #3**, the last project of Phase 3: a tool that works with **both** AWS and Google Cloud.
+➡️ **Next:** [Lesson 20](../lesson-20-project-multicloud-sync/) — **Project #3**, the last project of Phase 3: a tool that works with **both** AWS and Google Cloud.

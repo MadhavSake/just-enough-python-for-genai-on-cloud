@@ -592,4 +592,4 @@ In S3 now: 11 object(s), e.g. ['gcs-backup/backup/notes/prompts.txt', 'gcs-backu
 
 🧹 **खत्म?** `python lesson-19-google-cloud-python\06_cleanup.py` — फिर console में **Cloud Storage** और **Compute Engine → VM instances / Disks** एक बार देख लो।
 
-➡️ **Next:** Lesson 20 — **Project #3**, Phase 3 का आख़िरी project: एक tool जो AWS और Google Cloud **दोनों** के साथ काम करता है।
+➡️ **Next:** [Lesson 20](../lesson-20-project-multicloud-sync/) — **Project #3**, Phase 3 का आख़िरी project: एक tool जो AWS और Google Cloud **दोनों** के साथ काम करता है।

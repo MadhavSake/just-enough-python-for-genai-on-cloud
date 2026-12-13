@@ -64,6 +64,7 @@ python -m pip install -r requirements.txt
 | 17 | AWS Setup and boto3 Basics | [lesson-17-aws-boto3-basics](lesson-17-aws-boto3-basics/) |
 | 18 | boto3 Hands-On: S3 and EC2 | [lesson-18-boto3-s3-ec2](lesson-18-boto3-s3-ec2/) |
 | 19 | Google Cloud with Python: Cloud Storage and Compute Engine | [lesson-19-google-cloud-python](lesson-19-google-cloud-python/) |
+| 20 | 🛠️ Project #3: Multi-Cloud Backup Sync | [lesson-20-project-multicloud-sync](lesson-20-project-multicloud-sync/) |
 
 ## Conventions
 - Commits: `lesson-NN: short description`
