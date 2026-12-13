@@ -465,4 +465,4 @@ Rejected: message cannot be empty
 
 You can now read and write files, JSON and YAML; handle errors and retries; install libraries and manage secrets; call web APIs; and understand the classes inside SDKs. That's everything you need to start talking to the cloud.
 
-➡️ **Next:** Lesson 16 — **Project #2** (optional), which combines this phase into one tool. Then Phase 3 — Python on the Cloud, starting with **boto3**.
+➡️ **Next:** [Lesson 16 — **Project #2**](../lesson-16-project-log-analyzer/) (optional), which combines this phase into one tool. Then Phase 3 — Python on the Cloud, starting with **boto3**.

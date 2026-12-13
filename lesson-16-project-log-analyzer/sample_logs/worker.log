@@ -1,0 +1,7 @@
+2026-12-01 09:01:00 INFO worker Worker started with 4 threads
+2026-12-01 09:30:00 INFO worker Processed 120 jobs
+2026-12-01 09:45:10 ERROR worker Job 881 failed: timeout after 30s calling payments
+2026-12-01 09:46:10 ERROR worker Job 882 failed: timeout after 30s calling payments
+2026-12-01 09:47:12 WARNING worker Queue length 540 above threshold 500
+2026-12-01 10:00:00 INFO worker Processed 98 jobs
+2026-12-01 10:15:33 ERROR worker Job 913 failed: timeout after 30s calling payments

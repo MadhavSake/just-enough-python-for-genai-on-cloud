@@ -1,0 +1,12 @@
+2026-12-01 09:00:01 INFO api Server started on port 8080
+2026-12-01 09:05:12 INFO api GET /orders 200 in 45ms
+2026-12-01 09:07:40 WARNING api Slow response GET /orders took 2300ms
+2026-12-01 09:10:03 ERROR api Database connection refused host=db-1 port=5432
+2026-12-01 09:10:09 ERROR api Database connection refused host=db-1 port=5432
+2026-12-01 09:10:15 ERROR api Database connection refused host=db-1 port=5432
+2026-12-01 09:12:44 INFO api GET /health 200 in 3ms
+2026-12-01 09:15:20 ERROR api Invalid token for user=alex@example.com token=sk-live-9f8e7d6c5b4a
+2026-12-01 09:20:00 INFO api GET /orders 200 in 51ms
+this line is broken
+2026-12-01 10:02:31 WARNING api Slow response GET /cart took 1800ms
+2026-12-01 10:30:12 CRITICAL api Out of memory: container OOMKilled limit=512Mi

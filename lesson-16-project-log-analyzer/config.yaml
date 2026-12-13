@@ -1,0 +1,16 @@
+# Settings for the log analyzer. No secrets here - the API key lives in .env
+project: shop-platform
+
+logs_folder: sample_logs        # relative to THIS file
+log_pattern: "*.log"
+min_level: WARNING              # WARNING, ERROR and CRITICAL count as problems
+top_problems: 5
+output_folder: output
+
+ai:
+  enabled: true
+  base_url: http://127.0.0.1:8766   # the local mock AI server (free, offline)
+  model: demo-small
+  timeout_seconds: 5
+  max_retries: 3
+  start_mock_server: true           # start mock_ai_server.py automatically

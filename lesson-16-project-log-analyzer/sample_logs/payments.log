@@ -1,0 +1,6 @@
+2026-12-01 09:00:05 INFO payments Payments service ready
+2026-12-01 09:44:58 ERROR payments Gateway timeout after 30s order=1042
+2026-12-01 09:45:59 ERROR payments Gateway timeout after 30s order=1043
+2026-12-01 10:15:20 ERROR payments Gateway timeout after 30s order=1077
+2026-12-01 10:20:00 INFO payments Retry queue empty
+2026-12-01 10:40:11 WARNING payments Card declined order=1090

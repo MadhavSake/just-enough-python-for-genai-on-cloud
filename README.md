@@ -60,6 +60,7 @@ python -m pip install -r requirements.txt
 | 13 | Modules, `pip` and Virtual Environments | [lesson-13-modules-pip-venv](lesson-13-modules-pip-venv/) |
 | 14 | Web APIs with `requests` | [lesson-14-web-apis](lesson-14-web-apis/) |
 | 15 | Classes: Understanding SDK Objects | [lesson-15-classes](lesson-15-classes/) |
+| 16 | 🛠️ Project #2: AI-Assisted Log Analyzer | [lesson-16-project-log-analyzer](lesson-16-project-log-analyzer/) |
 
 ## Conventions
 - Commits: `lesson-NN: short description`
