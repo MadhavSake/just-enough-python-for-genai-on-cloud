@@ -523,4 +523,4 @@ HTTP calls in total: 2
 
 आपने एक real, multi-module tool बनाया: config, file parsing, grouping, secret redaction, retries वाला API client, और reports — हर जगह clear errors के साथ। आगे आप जो cloud automation scripts लिखेंगे, उनमें से ज़्यादातर का shape यही होता है।
 
-➡️ **Next:** Phase 3 — Python on the Cloud। पहले AWS account **safely** setup करना (billing alerts, कोई root keys नहीं), फिर **boto3**।
+➡️ **Next:** [Lesson 17](../lesson-17-aws-boto3-basics/) — Phase 3 — Python on the Cloud। पहले AWS account **safely** setup करना (billing alerts, कोई root keys नहीं), फिर **boto3**।
